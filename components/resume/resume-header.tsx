@@ -50,10 +50,7 @@ export function ResumeHeader({ data }: ResumeHeaderProps) {
           {data.summary}
         </p>
         <div className="flex flex-wrap gap-4">
-          <BrutalistButton href="/resume.pdf" variant="yellow" external>
-            Download PDF
-          </BrutalistButton>
-          <BrutalistButton href="mailto:hello@example.com" variant="blue" external>
+          <BrutalistButton href="mailto:hello@example.com" variant="yellow" external>
             Contact Me
           </BrutalistButton>
         </div>

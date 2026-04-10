@@ -43,7 +43,7 @@ export function Hero() {
   return (
     <section
       ref={containerRef}
-      className="min-h-[calc(100vh-4rem)] flex items-center justify-center section-cream border-b-[3px] border-black"
+      className="relative min-h-[calc(100vh-4rem)] flex items-center justify-center section-cream border-b-[3px] border-black"
     >
       <div className="max-w-4xl mx-auto px-4 text-center py-24">
         {/* Decorative background element */}

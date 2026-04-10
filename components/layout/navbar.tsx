@@ -42,7 +42,10 @@ export function Navbar() {
         <button
           className="sm:hidden flex flex-col gap-1.5 p-2"
           onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle menu"
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={menuOpen}
+          aria-controls="mobile-menu"
+          type="button"
         >
           <span className={`block w-6 h-0.5 bg-black transition-all ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
           <span className={`block w-6 h-0.5 bg-black transition-all ${menuOpen ? "opacity-0" : ""}`} />
@@ -52,7 +55,7 @@ export function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="sm:hidden border-t-[3px] border-black bg-white">
+        <div id="mobile-menu" className="sm:hidden border-t-[3px] border-black bg-white">
           {navLinks.map((link) => (
             <Link
               key={link.href}

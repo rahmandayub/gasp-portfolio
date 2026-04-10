@@ -22,6 +22,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://yourdomain.com"),
   title: "Gasp Portfolio — Full Stack Developer",
   description: "Portfolio showcasing full stack web development projects and skills",
 };
